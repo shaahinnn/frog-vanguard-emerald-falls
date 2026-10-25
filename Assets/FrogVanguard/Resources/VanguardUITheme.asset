@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073c83a6d5f6b1343b72462332d5aea3, type: 3}
+  m_Name: VanguardUITheme
+  m_EditorClassIdentifier: Assembly-CSharp::EmeraldFalls.VanguardUITheme
+  background: {fileID: 21300000, guid: 6049169beedd18a4d8eefe12f991a0a2, type: 3}
+  title: {fileID: 21300000, guid: 2abd7d5d0de070d41b4581331a702f11, type: 3}
+  buttonNormal: {fileID: 21300000, guid: d2de194b6a78c0043a5367e45dfba9e6, type: 3}
+  buttonHover: {fileID: 21300000, guid: 58fc5dfe472fdeb46846fd7392201b1e, type: 3}
+  buttonPressed: {fileID: 21300000, guid: 4a47e78011c65e34297fbb67c7ffb64b, type: 3}
+  buttonSelected: {fileID: 21300000, guid: 604bd21f454d779478a46dfe957cb808, type: 3}
+  buttonDisabled: {fileID: 21300000, guid: eb5b43e2edf7d0242955b6b5e7c9f4f9, type: 3}
+  mainPanel: {fileID: 21300000, guid: 113cb2ebe8c431e4d989e218344a6d04, type: 3}
+  pausePanel: {fileID: 21300000, guid: 24194477f9d045446b1321cc0a15222f, type: 3}
+  settingsPanel: {fileID: 21300000, guid: 9a475aae4c42e7743b407e5853772c2c, type: 3}
+  controlsPanel: {fileID: 21300000, guid: 729b10eeb2ee61f4181f6352653b8e59, type: 3}
+  confirmPanel: {fileID: 21300000, guid: e2df98ded59f6f942b3f775386dda3fd, type: 3}
+  victoryPanel: {fileID: 21300000, guid: 606b56f7c68c797488c8ac235822abce, type: 3}
+  defeatPanel: {fileID: 21300000, guid: 4d8119693f32acc4d84fe3d4235ac77f, type: 3}
+  tooltipPanel: {fileID: 21300000, guid: 1e0ad1bd5d91edd4798559f30a34f07b, type: 3}
+  notificationPanel: {fileID: 21300000, guid: e0f1ecd2cd2ef5349846b516d7c4d2d8, type: 3}
+  healthContainer: {fileID: 21300000, guid: cd67524746d645447b611be91e20c2d1, type: 3}
+  heartFull: {fileID: 21300000, guid: b76ab12fbb1c03740b9ffefa5309fb45, type: 3}
+  heartDamaged: {fileID: 21300000, guid: e80f6721a1a074a429c364e9d58cc510, type: 3}
+  heartEmpty: {fileID: 21300000, guid: dd116cdce5e73d84992e0abb1b11c48e, type: 3}
+  energyFrame: {fileID: 21300000, guid: f5400b9edd64b5f4ab4c2e9059b43c1d, type: 3}
+  energyFill: {fileID: 21300000, guid: dc0671094936dd149a0159c8b28c1392, type: 3}
+  energyReadyOrnament: {fileID: 21300000, guid: dc77df0e1dc62d244bd5155daef60cb6, type: 3}
+  coin: {fileID: 21300000, guid: c2c789cf4732ffc439153177bfd78bf2, type: 3}
+  currencyBacking: {fileID: 21300000, guid: ca5f20ffd1caa67498c795c500232631, type: 3}
+  coinCounterBacking: {fileID: 21300000, guid: 2d1703a03f7c9104ea247f7a1fa16dfb, type: 3}
+  crystalCounterBacking: {fileID: 21300000, guid: c5d8b347d3701354da2ea5eef06a8e3d, type: 3}
+  crystal: {fileID: 21300000, guid: 2e656b7968c3ee04792691857cadccfc, type: 3}
+  abilityFrame: {fileID: 21300000, guid: a7bfcf0f7c2a90942ad9eea1bdec9ea3, type: 3}
+  dash: {fileID: 21300000, guid: 1d3c4ad92844096498748208c06ed0c1, type: 3}
+  grapple: {fileID: 21300000, guid: da185fff7d8cab646a3f6fd997a68194, type: 3}
+  doubleJump: {fileID: 21300000, guid: 2f6ac21e7e08f2342b03e5557fa44464, type: 3}
+  teleport: {fileID: 21300000, guid: bdbb74fa9fe6e6b44817a41b881cfd3a, type: 3}
+  slam: {fileID: 21300000, guid: 30486c068de77f640a6b7ebfff44eaa9, type: 3}
+  shapeshift: {fileID: 21300000, guid: a20535cce62df0043b3a2d56845aba84, type: 3}
+  cooldownOverlay: {fileID: 21300000, guid: 193158b76ea116243b22b0b98136016c, type: 3}
+  keyPrompt: {fileID: 21300000, guid: 4ac6f13fdd984764b91a240ebf3ca8fd, type: 3}
+  bossFrame: {fileID: 21300000, guid: 145abe5af5b6cbe458bf3a01b18d73d1, type: 3}
+  bossFill: {fileID: 21300000, guid: de5a9b213a4aaec43b77a8b2b1b695f8, type: 3}
+  displayFont: {fileID: 12800000, guid: d1cccc8edf248fc48859d1709ab64585, type: 3}
+  bodyFont: {fileID: 12800000, guid: 15765cf0733a0ac478bcf051196c41c4, type: 3}
